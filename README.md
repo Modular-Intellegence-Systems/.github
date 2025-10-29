@@ -1,10 +1,10 @@
 # Modular-Intellegence-Systems/.github
 
-Репозиторий профиля GitHub-организации Modular-Intellegence-Systems. Хранит публичный `profile/README.md`, поддерживаемый в Flagship-формате, и вспомогательные артефакты (issue templates, гайды онбординга).
+Profile repository for the Modular Intellegence Systems organization. Hosts the public `profile/README.md` in Flagship format along with supporting artifacts (issue templates, onboarding guides, governance notes).
 
-> Изменения в профиле проходят такой же review, как и код: обсуждение → brief → PR → evidence (CI/превью).
+> Profile changes follow the same rigor as code: discussion  ->  brief  ->  PR  ->  evidence (CI or preview).
 
-## Поддержка
-- Обновлять README при каждом изменении миссии, дорожной карты или стандартов качества.
-- Добавлять issue templates и гайды, когда открываем публичные contribution-потоки.
-- После merge синхронизировать описание организации и pinned-репозитории.
+## Maintenance
+- Update the profile whenever the mission, roadmap, or quality standards change.
+- Add issue templates and onboarding guides as contribution pathways open.
+- After each merge, sync the organization description and pinned repositories with the new content.
