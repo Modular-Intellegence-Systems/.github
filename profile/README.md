@@ -1,50 +1,50 @@
 # Modular Intellegence Systems
 
-> **Reasoning-first AGI stack.** Мы собираем модульный интеллект, где ядро рассуждает, память хранит опыт, а инструменты исполняют решения — без компромиссов по качеству.
+> Deterministic AGI architecture built around a reasoning-first core, verifiable memory, and production-grade tooling.
 
-- 🚀 **Mission:** отделить мышление от хранения знаний, чтобы агенты оставались лёгкими, детерминированными и воспроизводимыми.
-- 🧠 **Architecture:** Reasoning Core ↔ Memory Brain ↔ Tooling Mesh, управляемые дорожной картой Consciousness Controller.
-- 🏁 **Flagship стандарт:** 0 костылей, 0 «быстрых побед», только инженерные практики, которые выдерживают аудит.
+- Mission: separate thinking from storage so agents remain lightweight, reproducible, and auditable.
+- Architecture: Reasoning Core <> Memory Brain <> Tooling Mesh, governed by the Consciousness Controller roadmap.
+- Quality Bar: Flagship standard with zero hacks, measurable evidence, and continuous governance.
 
-## Что мы строим
-- **Reasoning Core** — планирование и принятие решений с проверяемыми трассами и golden-тестами.
-- **Memory Brain (MindFabric)** — граф-векторное долговременное хранилище опыта, способное подмешивать контекст в real time.
-- **Tooling Mesh** — сеть MCP- и HTTP-адаптеров, превращающих решения в действия.
-- **CONTEXT/1.2** — общий формат капсул, гарантирующий совместимость между модулями и инфраструктурой партнёров.
-- **Consciousness Controller** (roadmap) — управляющий слой, который ставит цели, следит за нагрузкой и удерживает единый курс.
+## What We Build
+- Reasoning Core: planning and decision pipelines with traceable execution and golden tests.
+- Memory Brain (MindFabric): long-term graph-vector memory streaming relevant context in real time.
+- Tooling Mesh: MCP and HTTP adapters that turn plans into action across platforms.
+- CONTEXT/1.2: shared capsule format ensuring module interoperability and third-party integrations.
+- Consciousness Controller (roadmap): supervisory layer that aligns goals, load, and outcomes.
 
-## Flagship требования к инженерии
-- **Design:** DDD, Ports & Adapters, Modular Monolith First.
-- **Код:** стандарт «0 mocks, 0 fakes, 0 stubs», покрытие ≥85%, видимый cyclone ≤10.
-- **Процессы:** `make review` перед каждым merge, документированные ADR, evidence-пакеты в PR.
-- **Качество данных:** golden suites, реплики окружений, строгая проверка входов/выходов.
+## Flagship Engineering Standard
+- Design: Domain-Driven Design, Ports and Adapters, Modular Monolith first.
+- Code: zero mocks/fakes/stubs, coverage >=85 percent, cyclomatic complexity <=10.
+- Process: `make review` before every merge, documented ADRs, evidence packets in each PR.
+- Data Quality: golden suites, reproducible environments, strict input/output validation.
 
-## Активные программы
-| Область | Что уже готово | Следующий фокус |
+## Active Programs
+| Area | Delivered | Next Focus |
 | --- | --- | --- |
-| **CONTEXT/1.2** | Спецификация, golden-тесты, CI `goldens.yml`. | Расширение пакета негативных сценариев, публичный Registry. |
-| **Memory Brain** | MindFabric с SQLite и OpenAI Vector Store. | Расшаривание в виде облачного сервиса, контроль задержек <150 мс. |
-| **Tooling Mesh** | MCP-плагины, HTTP адаптеры. | Каталог действий с SLO и auto-heal playbooks. |
-| **Consciousness** | ADR 0001, эксперименты. | MVP контроллера задач, метрики когнитивной нагрузки. |
+| CONTEXT/1.2 | Specification, golden suite, `goldens.yml` CI. | Expand negative scenarios and publish registry. |
+| Memory Brain | MindFabric with SQLite and OpenAI Vector Store backends. | Launch managed service, hold latency under 150 ms. |
+| Tooling Mesh | MCP plugins and HTTP adapters. | Build action catalog with SLOs and automated recovery playbooks. |
+| Consciousness | ADR 0001 and exploratory experiments. | MVP task controller and cognitive load metrics. |
 
-## Как присоединиться
-1. **Прочитай** `AGENTS.md` и roadmap в профильных репозиториях.
-2. **Подними окружение:** `make bootstrap` + `make review` → убедись, что golden-тесты зелёные.
-3. **Выбери задачу:** issue → короткий design brief → согласование → PR с evidence.
-4. **Обсуждение:** GitHub Discussions + еженедельный Flagship sync.
+## How to Contribute
+1. Read `AGENTS.md` plus repository roadmaps.
+2. Bootstrap locally: run `make bootstrap` and `make review` until golden tests pass.
+3. Select an issue, submit a concise design brief, align scope, then open a PR with evidence.
+4. Join discussions in GitHub Discussions and weekly Flagship sync calls.
 
-**Контакты:** magraytlinov@gmail.com · Discord/Telegram приглашения выдаём по запросу после короткого intro-call.
+**Contact**: magraytlinov@gmail.com (Discord or other channels shared after intro call).
 
-## Spotlight
-- [`Context`](https://github.com/Modular-Intellegence-Systems/Context) — спецификация и тестовый стек CONTEXT/1.2.
-- `Memory Brain` (скоро публично) — MindFabric, интеграции, метрики.
-- `Experiments/` — детерминированные прототипы, которые проходят через make review.
+## Spotlight Projects
+- [Context](https://github.com/Modular-Intellegence-Systems/Context): CONTEXT/1.2 specification and reference tooling.
+- Memory Brain (upcoming public repo): MindFabric integrations and telemetry.
+- Experiments: deterministic prototypes that graduate through the Flagship review flow.
 
-## Evidence & отчёты
-- ULX Corporate Brief (RU/EN) · Solo Feasibility · Operations Playbooks.
-- Roadmap snapshot (ежеквартально) и Flagship metric обзоры (determinism, latency, cost, freshness).
-- Все новые релизы сопровождаются changelog + quality digest.
+## Evidence and Reports
+- ULX Corporate Brief (EN), Solo Feasibility, Operations Playbooks.
+- Quarterly roadmap snapshots and Flagship metric reviews (determinism, latency, cost, freshness).
+- Every release ships with a changelog plus a quality digest.
 
 ---
 
-Собираем модульный интеллект, который можно аудитировать, масштабировать и доверять. Если разделяешь ценности — присоединяйся и доведи очередной модуль до Flagship уровня.
+We build modular intelligence you can audit, scale, and trust. Share the standards, join the work, and take the next module to Flagship readiness.

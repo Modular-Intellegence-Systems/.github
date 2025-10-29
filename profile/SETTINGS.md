@@ -1,27 +1,27 @@
-# GitHub Organization Settings — Modular Intellegence Systems
+# GitHub Organization Settings - Modular Intellegence Systems
 
 ## Overview
-- **Display name:** Modular Intellegence Systems
-- **Description:** Reasoning-first AGI stack · Reasoning Core + Memory Brain + Tooling Mesh.
-- **Location:** Remote · Worldwide
-- **URL:** https://github.com/Modular-Intellegence-Systems
+- Display name: Modular Intellegence Systems
+- Description: Reasoning-first AGI stack  -  Reasoning Core + Memory Brain + Tooling Mesh.
+- Location: Remote  -  Worldwide
+- URL: https://github.com/Modular-Intellegence-Systems
 
 ## Profile
-- Обновлённый `profile/README.md` — в Flagship-формате, отражает миссию и активные программы.
-- Обновлять даты/статусы при каждом квартальном обзоре или значимых релизах.
+- `profile/README.md` stays in Flagship format and must reflect the current mission, programs, and evidence.
+- Refresh dates and status blocks after each quarterly review or major release.
 
-## Pinned repositories
-1. `Context` — спецификация CONTEXT/1.2.
-2. `Memory Brain` — публичный репозиторий MindFabric (добавить при открытии).
-3. `Experiments` — витрина детерминированных прототипов (когда станет публичной).
+## Pinned Repositories
+1. `Context` - CONTEXT/1.2 specification and golden suite.
+2. `Memory Brain` - MindFabric public repository (pin once published).
+3. `Experiments` - showcase for deterministic prototypes (pin when the repo is public).
 
-## Access & Policies
-- Запретить прямые push в default-ветки, обязательный PR review (минимум 1 approver).
-- Требовать зелёный `goldens.yml` перед merge.
-- Включить Dependabot alerts и security advisories.
+## Access and Policies
+- Block direct pushes to default branches; require at least one approving PR review.
+- Require the `goldens.yml` status check before merge.
+- Enable Dependabot alerts and security advisories for every repository.
 
 ## Communication
-- Включить GitHub Discussions для публичных вопросов.
-- Добавить ссылку на календарь Flagship sync после публикации расписания.
+- Keep GitHub Discussions enabled for external questions.
+- Add the Flagship sync calendar link once the schedule goes public.
 
-Последнее обновление: 2025-10-28.
+Last updated: 2025-10-28.
